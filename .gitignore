@@ -1,0 +1,11 @@
+# Python cache & env
+__pycache__/
+*.pyc
+env/
+myenv/
+
+# Node
+node_modules/
+
+# OS files
+.DS_Store
